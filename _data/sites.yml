@@ -61,6 +61,10 @@
       url: https://gyuha.com/spell-magic/
       desc: 초원에서 아홉 가지 주문으로 겨루는 마법사 결투 게임.
       tag: Game
+    - name: 우리동네 맞고
+      url: https://go-stop.gyuha.com/
+      desc: 브라우저에서 바로 즐기는 고스톱 맞고 게임.
+      tag: Godot
 
 - id: tools
   color: "#3f5d8c"
