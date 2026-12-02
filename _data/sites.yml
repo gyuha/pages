@@ -19,6 +19,10 @@
       url: https://game.gyuha.com/
       desc: 게임 개발 정보와 기술 튜토리얼, 개발 일지를 모으는 블로그.
       tag: Game Dev
+    - name: 요리 블로그
+      url: https://cook.gyuha.com/
+      desc: 레시피를 모아 두는 요리 블로그.
+      tag: Recipe
 
 - id: games
   color: "#a9492a"
@@ -65,6 +69,10 @@
       url: https://go-stop.gyuha.com/
       desc: 브라우저에서 바로 즐기는 고스톱 맞고 게임.
       tag: Godot
+    - name: 묵검 (墨劍)
+      url: https://gyuha.com/ink-fighter/
+      desc: 조선시대 무사가 요괴를 베는 수묵화풍 3D 액션 로그라이크.
+      tag: Game
 
 - id: tools
   color: "#3f5d8c"
