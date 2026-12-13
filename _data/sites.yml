@@ -73,6 +73,10 @@
       url: https://gyuha.com/ink-fighter/
       desc: 조선시대 무사가 요괴를 베는 수묵화풍 3D 액션 로그라이크.
       tag: Game
+    - name: 사선 · DEADLINE
+      url: https://gyuha.com/zombi-survival/
+      desc: 두 생존자가 군견과 함께 감염체 무리를 돌파해 헬기장으로 탈출하는 좀비 서바이벌 로그라이트.
+      tag: Game
 
 - id: tools
   color: "#3f5d8c"
